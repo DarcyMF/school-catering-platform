@@ -1,0 +1,41 @@
+id,catererId,name,description,estimatedCost,available
+068c8da3-557d-4077-8d51-67f8e1c9ee89,cat-1,Gnocchi in Tomato Sauce,Gnocchi in Tomato Sauce,35.0,TRUE
+235c6866-0dda-4b85-9e09-ea79d483bf4f,cat-1,Japanese Chicken Curry,Japanese Chicken Curry,35.0,TRUE
+81af4592-064b-427c-953e-66ea1a324ed4,cat-1,"Chicken, Bacon, Avo Wrap","Chicken, Bacon, Avo Wrap",35.0,TRUE
+82166044-d3cb-49a2-930a-bee9eff9b3e8,cat-1,Fish Taco Bowl,Fish Taco Bowl,35.0,TRUE
+a2034275-b8c4-421d-a082-aa5a06014ff0,cat-1,Sweet and Sour Chicken,Sweet and Sour Chicken,35.0,TRUE
+c2c65298-65bb-4aeb-b9e8-7f705be9db0c,cat-1,Shrimp Fried Rice,Shrimp Fried Rice,35.0,TRUE
+cdb0de03-2f6e-4291-869e-fd07b3f5cae3,cat-1,Spaghetti Bolognese + Garlic Bread,Spaghetti Bolognese + Garlic Bread,35.0,TRUE
+d13afff1-c4f1-496a-ae27-ab0b86fe2b6c,cat-1,Korean Beef Bulgogi Rice Bowl,Korean Beef Bulgogi Rice Bowl,35.0,TRUE
+d77b8e38-aa49-4cf7-9717-81218c54c6dc,cat-1,Fried Chicken Burger + Chips,Fried Chicken Burger + Chips,35.0,TRUE
+dc2bf209-3409-48d7-a51d-4d9c12aca32e,cat-1,Classic Cream Pasta,Classic Cream Pasta,35.0,TRUE
+0e7e1ed4-e777-475a-a9b1-7d1d0443bbec,cat-2,Mie Goreng,Mie Goreng,20.5,TRUE
+0ee28d39-8ea6-4cdc-9f8f-aa7cf51e460f,cat-2,Chinese Honey Soy Noodles,Chinese Honey Soy Noodles,20.5,TRUE
+1bf0fc28-f636-46fc-ac01-a0c5b65952a0,cat-2,Creamy Garlic Beef Noodles,Creamy Garlic Beef Noodles,20.5,TRUE
+2be0ecf5-5403-43fb-9e51-83d51c937848,cat-2,Spaghetti meatballs,Spaghetti meatballs,20.5,TRUE
+76a64ebd-3d72-4257-bf29-432dd1f0f9b7,cat-2,Stir-fry Noodles topped with Chicken,Stir-fry Noodles topped with Chicken,20.5,TRUE
+83dd1188-b38a-4677-9c43-6cb271f9eca9,cat-2,Spicy Miso Udon,Spicy Miso Udon,20.5,TRUE
+8cbac0d6-e6de-46c5-9622-baced2996024,cat-2,Grilled Pork Vermicelli Salad,Grilled Pork Vermicelli Salad,20.5,TRUE
+949e9fad-9461-443e-894c-bb23524c062d,cat-2,Bacon Carbonara,Bacon Carbonara,20.5,TRUE
+9f49deb3-1102-442e-bf01-3d7c5e42da65,cat-2,Lemongrass Grilled Beef and Noodles,Lemongrass Grilled Beef and Noodles,20.5,TRUE
+a4a8f2e2-632a-4ffd-8081-e37686e58f79,cat-2,Beef Pad Thai,Beef Pad Thai,20.5,TRUE
+0964446c-5e66-4e9b-a42f-296834f919c8,cat-3,Chinese Honey Soy Noodles,Chinese Honey Soy Noodles,5.5,TRUE
+1f912dc8-9614-4740-a2d3-e077b2bdc245,cat-3,"Chicken Parmi, chips and salad","Chicken Parmi, chips and salad",5.5,TRUE
+399644c6-474e-4210-936e-1016e18e0ff2,cat-3,Chicken Karaage ricebowl,Chicken Karaage ricebowl,5.5,TRUE
+403802e8-621c-4f60-8f0f-25241c65a265,cat-3,Lamb wrap,Lamb wrap,5.5,TRUE
+5e3f67bc-8661-46b8-b614-69d70a942271,cat-3,Beef Fried Rice,Beef Fried Rice,5.5,TRUE
+8a32aeae-7e89-4b99-acf1-f3ecea11a39d,cat-3,Japanese Chicken Katsu,Japanese Chicken Katsu,5.5,TRUE
+d44d56a0-7485-4fe3-b4e0-41535befbf5a,cat-3,Creamy Udon,Creamy Udon,5.5,TRUE
+f113cea2-132f-43d1-a57b-a8eef6abcdf0,cat-3,Teriyaki Salmon rice bowl,Teriyaki Salmon rice bowl,5.5,TRUE
+fa123295-4359-453a-adbe-db89ee0ab9e5,cat-3,Mongolian Beef and Rice,Mongolian Beef and Rice,5.5,TRUE
+fe296b95-919a-4233-a7d6-e0d0b68a849a,cat-3,Sweet and Sour Chicken,Sweet and Sour Chicken,5.5,TRUE
+0ddb7c89-8d36-46ea-b9a2-747868f6b61a,cat-4,Nacho Fries,Nacho Fries,15.0,TRUE
+107f958b-13f2-4452-be1f-5d55a2e37a64,cat-4,Pulled pork burrito bowl,Pulled pork burrito bowl,15.0,TRUE
+a381140c-46c8-444e-8a54-e278940b21a5,cat-4,Cali Burrito,Cali Burrito,15.0,TRUE
+ae20180d-fbb4-4b46-a880-e07a0aec0a1b,cat-4,Grilled Chicken Burrito,Grilled Chicken Burrito,15.0,TRUE
+aea1a8df-1c3a-47dd-9d34-94d563530a66,cat-4,Breakfast Tacos,Breakfast Tacos,15.0,TRUE
+bbf3cd36-7026-4ca4-a66e-529c35c5eca4,cat-4,Chicken Enchilada,Chicken Enchilada,15.0,TRUE
+c1a474b5-11ef-4570-8b41-7c3811c66fc7,cat-4,Crispy Chicken Taco,Crispy Chicken Taco,15.0,TRUE
+d8f158b8-8ec2-432e-8a27-252b75850435,cat-4,Chicken Quesadilla,Chicken Quesadilla,15.0,TRUE
+dea9fc03-3239-46d4-bcd0-a58cd8d36b2d,cat-4,Nachos,Nachos,15.0,TRUE
+ffb691d3-3e11-46d3-b0dd-d117181c1ddc,cat-4,Caesar Salad,Caesar Salad,15.0,TRUE

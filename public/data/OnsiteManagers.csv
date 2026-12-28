@@ -1,0 +1,8 @@
+id,name,phone,email,schoolId,defaultDayOfWeek,notes
+21b3e823-9623-4092-80fb-94b9d421fdf3,Ellis,0400 000 000,ellis@example.com,sch-4,Monday,
+42015a9f-8f2c-4034-b8cd-2ef7583ceae0,Blair,0400 000 000,blair@example.com,sch-3,Monday,
+4541950c-028f-43cd-b1fb-2b7ccb754dd6,Drew,0400 000 000,drew@example.com,sch-2,Monday,
+57f0a151-8ec5-47dc-9602-6e4be7a3dcfb,Gray,0400 000 000,gray@example.com,sch-3,Monday,
+c9848928-c2be-4dbf-a9fe-a0289140adce,Casey,0400 000 000,casey@example.com,sch-2,Monday,
+ccdf3ab9-0aee-4341-8fd1-df3c8e37bbdb,Finley,0400 000 000,finley@example.com,sch-1,Monday,
+cf6fcd75-11fe-4576-a4d1-95651cc2b4f6,Alex,0400 000 000,alex@example.com,sch-6,Monday,

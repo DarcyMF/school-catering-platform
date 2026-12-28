@@ -1,0 +1,12 @@
+id,schoolId,dayOfWeek,startTime,endTime,dinnerBreakTime,building,room,catererId,onsiteManagerId,term,weekPattern,status
+ses-01,sch-6,Tuesday,15:30,17:30,16:15,Main,Room 1,cat-1,,Term 2 2026,weekly,active
+ses-02,sch-3,Tuesday,15:30,17:30,16:15,Main,Room 2,cat-2,,Term 2 2026,weekly,active
+ses-03,sch-3,Wednesday,15:30,17:30,16:15,Main,Room 3,cat-2,,Term 2 2026,weekly,active
+ses-04,sch-5,Thursday,15:30,17:30,16:15,Main,Room 4,cat-2,,Term 2 2026,weekly,active
+ses-05,sch-2,Monday,15:30,17:30,16:15,Main,Room 5,cat-3,,Term 2 2026,weekly,active
+ses-06,sch-2,Tuesday,15:30,17:30,16:15,Main,Room 6,cat-3,,Term 2 2026,weekly,active
+ses-07,sch-2,Thursday,15:30,17:30,16:15,Main,Room 7,cat-3,,Term 2 2026,weekly,active
+ses-08,sch-4,Monday,15:30,17:30,16:15,Main,Room 8,cat-4,,Term 2 2026,weekly,active
+ses-09,sch-4,Tuesday,15:30,17:30,16:15,Main,Room 9,cat-4,,Term 2 2026,weekly,active
+ses-10,sch-1,Monday,15:30,17:30,16:15,Main,Room 10,cat-4,,Term 2 2026,weekly,active
+ses-11,sch-1,Wednesday,15:30,17:30,16:15,Main,Room 11,cat-4,,Term 2 2026,weekly,active

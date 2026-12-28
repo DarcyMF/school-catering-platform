@@ -1,0 +1,55 @@
+id,studentId,restriction
+sdr-1,stu-0092,No Fish
+sdr-2,stu-0223,Nut Free
+sdr-3,stu-0171,No Shellfish
+sdr-4,stu-0045,No Beef
+sdr-5,stu-0203,vegetarian
+sdr-6,stu-0238,halal
+sdr-7,stu-0206,vegetarian
+sdr-8,stu-0044,halal
+sdr-9,stu-0082,No Beef
+sdr-10,stu-0088,halal
+sdr-11,stu-0066,No Beef
+sdr-12,stu-0015,"No Beef, No Pork"
+sdr-13,stu-0078,vegetarian
+sdr-14,stu-0303,halal
+sdr-15,stu-0239,halal
+sdr-16,stu-0075,vegetarian
+sdr-17,stu-0314,halal
+sdr-18,stu-0306,halal
+sdr-19,stu-0243,Nut Free
+sdr-20,stu-0180,halal
+sdr-21,stu-0080,halal
+sdr-22,stu-0281,No Beef
+sdr-23,stu-0281,vegetarian
+sdr-24,stu-0068,halal
+sdr-25,stu-0011,No Beef
+sdr-26,stu-0008,"Gluten Free, Dairy Free"
+sdr-27,stu-0053,No Beef
+sdr-28,stu-0270,halal
+sdr-29,stu-0072,No Beef
+sdr-30,stu-0223,"Gluten Free, Dairy Free"
+sdr-31,stu-0100,No Red Meat
+sdr-32,stu-0109,vegetarian
+sdr-33,stu-0015,No Seafood
+sdr-34,stu-0129,"Nut Free, No Shellfish, Opted out of Catering"
+sdr-35,stu-0109,No Beef
+sdr-36,stu-0150,halal
+sdr-37,stu-0257,vegetarian
+sdr-38,stu-0124,halal
+sdr-39,stu-0301,Nut Free
+sdr-40,stu-0167,halal
+sdr-41,stu-0133,halal
+sdr-42,stu-0279,halal
+sdr-43,stu-0215,No Pork
+sdr-44,stu-0068,"No Pork, No Shellfish"
+sdr-45,stu-0032,Nut Free
+sdr-46,stu-0182,Nut Free
+sdr-47,stu-0235,Dairy Free
+sdr-48,stu-0299,Gluten Free
+sdr-49,stu-0265,vegetarian
+sdr-50,stu-0216,"No Beef, No Pork"
+sdr-51,stu-0257,vegetarian
+sdr-52,stu-0067,Nut Free
+sdr-53,stu-0273,halal
+sdr-54,stu-0078,"Nut Free, No Seafood"

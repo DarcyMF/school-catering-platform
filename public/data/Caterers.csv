@@ -1,0 +1,5 @@
+id,name,email,phone,contactPerson,address,notes,qualityRating
+cat-1,Lakeview Kitchen,contacta@example.com,,Contact A,,Serves: Lake School. Able to serve: Lake School and Hill School.,4
+cat-2,Noodle Kitchen,contact52@example.com,,Contact B,,"Serves: Park School, South School. Able to serve: Park School, South School, North School.",4
+cat-3,Sushi Kitchen,contact1@example.com,,Contact C,,Serves: West School.,4
+cat-4,Burrito Kitchen,contact54@example.com,,Contact D,,"Serves: North School, Hill School.",4
