@@ -766,7 +766,7 @@ export default function MealsHub() {
                               {[...session.students].sort((a, b) => a.name.localeCompare(b.name)).map(student => {
                                 const req         = sessionReqs.find(r => r.studentId === student.id);
                                 const fullStudent = studentMap.get(student.id);
-                                const restrictions = (fullStudent?.dietaryRestrictions ?? []).filter(r => r !== "opted-out-of-catering") as string[];
+                                const restrictions = fullStudent?.dietaryRestrictions ?? [];
                                 return (
                                   <div key={student.id} className="flex items-center gap-2 px-3 py-1.5">
                                     <span className="text-xs text-slate-700 min-w-0 truncate flex-1">{student.name}</span>

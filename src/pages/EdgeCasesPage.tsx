@@ -1,7 +1,7 @@
 import { useState, useEffect, useMemo } from "react";
 import { dataService } from "../services/dataService";
 import {
-  AlertTriangle, Users, Calendar, Utensils, Ban,
+  AlertTriangle,
   RefreshCw, CheckCircle2, XCircle, AlertCircle, Info
 } from "lucide-react";
 import type { Student, Session, Caterer, Absence, Exclusion } from "../types";

@@ -138,7 +138,6 @@ export default function DataPage() {
   };
 
   // Build lookup maps
-  const schoolMap  = Object.fromEntries(schools.map(s => [s.id, s.name]));
   const catererMap = Object.fromEntries(caterers.map(c => [c.id, c.name]));
   const sessionMap = Object.fromEntries(sessions.map(s => [s.id, s]));
 

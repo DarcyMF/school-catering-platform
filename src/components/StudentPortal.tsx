@@ -119,7 +119,6 @@ export default function StudentPortal() {
 
   const [studentData, setStudentData] = useState<any>(null);
   const [studentSessions, setStudentSessions] = useState<any[]>([]);
-  const [sessionAbsences, setSessionAbsences] = useState<any[]>([]);
 
   const studentSession = useMemo(() => {
     if (studentSessions.length > 0) {
@@ -179,18 +178,6 @@ export default function StudentPortal() {
         ]);
         setStudentSessions(sessionsData.sessions || []);
         if (statusData) setWeekStatus(statusData as any);
-
-        // Load absences for this session to filter classmates
-        if (sessionsData.sessions && sessionsData.sessions.length > 0) {
-          const sessionId = sessionsData.sessions[0].id;
-          fetch(`http://localhost:8001/api/absences`)
-            .then(r => r.json())
-            .then(data => {
-              const abs = data.absences || data || [];
-              setSessionAbsences(abs.filter((a: any) => a.sessionId === sessionId));
-            })
-            .catch(() => {});
-        }
       }
     } catch {
       toast("error", "Failed to load data");
@@ -457,15 +444,6 @@ export default function StudentPortal() {
   // Sidebar tabs
   const unratedCount = pastMeals.filter(m => !m.existingRating).length;
   const weekStatusBlocked = weekStatus && weekStatus.status !== "active" && weekStatus.status !== "no_session";
-
-  const absentStudentIds = useMemo(() => {
-    const nextDateStr = nextSessionDate ? toLocalISO(nextSessionDate) : undefined;
-    return new Set(
-      sessionAbsences
-        .filter((a: any) => !nextDateStr || a.date === nextDateStr)
-        .map((a: any) => a.studentId)
-    );
-  }, [sessionAbsences, nextSessionDate]);
 
   const attending = weekStatus?.status !== "absent";
 

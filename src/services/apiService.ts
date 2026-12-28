@@ -1,3 +1,5 @@
+import type { DeliveryIssues } from "../types";
+
 const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:8001";
 
 export class ApiError extends Error {
@@ -48,6 +50,7 @@ export interface Student {
   school?: string;
   year_level: number;
   dietary_restrictions: string[];
+  opted_out_of_catering?: boolean;
   taste_preferences: string[];
   notes?: string;
   parent_name?: string;
@@ -122,6 +125,9 @@ export interface Order {
   week_start_date: string;
   status: "draft" | "generated" | "sent" | "confirmed" | "preparing" | "out_for_delivery" | "arrived" | "delivered" | "completed" | "cancelled";
   delivery_notes?: string;
+  delivery_issues?: Partial<DeliveryIssues>;
+  manager_notes?: string;
+  arrived_at?: string | null;
   total_meals: number;
   total_cost: number;
   created_at: string;

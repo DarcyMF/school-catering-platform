@@ -47,4 +47,3 @@ Open http://localhost:5173 and sign in with the password `demo1234`:
 ## Known gaps
 
 - The logins are for the demo only and aren't secure enough for real use.
-- `npm run typecheck` still reports some TypeScript errors. The build works.

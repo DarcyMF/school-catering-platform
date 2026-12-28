@@ -1,7 +1,7 @@
 import { fetchCsv, type CsvRow } from "./csvParser";
 import type {
   Student, Session, Caterer, School, OnsiteManager, Exclusion, Absence,
-  Order, OrderItem, MenuItem, MealRating, MealRequest, WeeklyMenuConfig,
+  Order, OrderItem, MenuItem, MealRequest, WeeklyMenuConfig,
   DietaryRestriction, DayOfWeek,
 } from "../types";
 import type { DataService } from "./dataService";
@@ -19,9 +19,20 @@ function num(v: string, fallback = 0): number {
 
 // ── Loader ─────────────────────────────────────────────────────────────────────
 
-let _cache: Awaited<ReturnType<typeof loadAll>> | null = null;
+interface CsvData {
+  schools: School[];
+  students: Student[];
+  sessions: Session[];
+  caterers: Caterer[];
+  orders: Order[];
+  absences: Absence[];
+  exclusions: Exclusion[];
+  managers: OnsiteManager[];
+}
 
-async function loadAll() {
+let _cache: CsvData | null = null;
+
+async function loadAll(): Promise<CsvData> {
   if (_cache) return _cache;
 
   const [
@@ -146,6 +157,7 @@ async function loadAll() {
     school: r.schoolId,
     yearLevel: num(r.yearLevel, 10),
     dietaryRestrictions: dietMap.get(r.id) ?? [],
+    optedOutOfCatering: false,
     tastePreferences: [],
     notes: r.notes ?? "",
     enrolledSessionIds: enrolMap.get(r.id) ?? [],
@@ -305,7 +317,7 @@ export const csvDataService: DataService = {
   async moveStudent(_id, _school, _sessions) { return {} as Student; },
 
   async addExclusion(data)  { return data as Exclusion; },
-  async addAbsence(data)    { return { id: `abs-${Date.now()}`, confirmed: true, ...data }; },
+  async addAbsence(data)    { return { id: `abs-${Date.now()}`, ...data }; },
   async removeAbsence()     { },
 
   async createOrder(sessionId, catererId, weekStartDate) {

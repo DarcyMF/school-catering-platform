@@ -5,6 +5,7 @@ import { dataService } from "../services/dataService";
 import Badge from "../components/ui/Badge";
 import Modal from "../components/ui/Modal";
 import { useToast } from "../components/ui/Toast";
+import type { DietaryRestriction } from "../types";
 import { sortByDayOfWeek, formatTime } from "../utils/format";
 import { getNextMonday, generateNextWeekOrders } from "../logic/orderGenerator";
 import {
@@ -55,8 +56,9 @@ export default function SchoolOperations() {
         name: studentForm.name, school: id!, yearLevel: parseInt(studentForm.yearLevel) || 10,
         ...(studentForm.email.trim() && { email: studentForm.email.trim() }),
         dietaryRestrictions: studentForm.dietaryRestrictions
-          ? studentForm.dietaryRestrictions.split(",").map(s => s.trim()).filter(Boolean)
+          ? studentForm.dietaryRestrictions.split(",").map(s => s.trim()).filter(Boolean) as DietaryRestriction[]
           : [],
+        optedOutOfCatering: false,
         tastePreferences: [], notes: "", enrolledSessionIds: [addSessionSessionId],
       });
       toast("success", "Student added to session");

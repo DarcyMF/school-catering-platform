@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from "react";
-import { MessageSquare, X, Loader, Download, Bot, AlertCircle, Settings } from "lucide-react";
+import { X, Loader, Download, Bot, AlertCircle } from "lucide-react";
 import { dataService } from "../../services/dataService";
 import { useAI } from "../../hooks/useAI";
 
@@ -109,6 +109,7 @@ export default function AutoFillSidebar() {
           name: st.name, school: schoolId,
           yearLevel: st.year_level || 10,
           dietaryRestrictions: st.dietary || [],
+          optedOutOfCatering: false,
           tastePreferences: st.taste_preferences || [],
           notes: "", enrolledSessionIds: [],
         });

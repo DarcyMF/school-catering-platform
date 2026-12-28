@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import {
   RefreshCw, Loader, ChefHat, Plus, Star,
   TrendingUp, TrendingDown, Minus, AlertTriangle,
-  Phone, CheckCircle, X, Users, Mail, ArrowRight, MapPin,
+  Phone, CheckCircle, X, Users, Mail, ArrowRight,
 } from "lucide-react";
 import { dataService } from "../services/dataService";
 import { useToast } from "../components/ui/Toast";

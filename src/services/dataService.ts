@@ -2,7 +2,7 @@ import type {
   Student, Session, Caterer, School, OnsiteManager, Exclusion, Absence,
   Order, MenuItem, MealRating, MealRequest, WeeklyMenuConfig
 } from "../types";
-import api, { ApiError } from "./apiService";
+import api, { ApiError, type Order as ApiOrder } from "./apiService";
 import {
   getWeeklyMenuConfigs as apiGetWeeklyMenuConfigs,
   createWeeklyMenuConfig as apiCreateWeeklyMenuConfig,
@@ -533,7 +533,7 @@ const apiDataService: DataService = {
   },
 
   async createOrder(sessionId, _catererId, weekStartDate) {
-    let order: any;
+    let order: ApiOrder;
     try {
       order = await api.generateOrder(sessionId, weekStartDate);
     } catch (e) {
